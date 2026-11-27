@@ -48,3 +48,67 @@ Disadvantages:
 Examples: Banking consortiums, supply-chain networks, enterprise networks using Corda.
 
 Conclusion: Public blockchains provide openness, private blockchains provide organizational control, and consortium blockchains provide shared control among multiple organizations.
+
+# Question 2 : Differentiate between Bitcoin and Ethereum. (4 marks)
+
+- Bitcoin is primarily designed as a digital currency.	
+    Ethereum is a programmable blockchain platform.
+
+- Its native cryptocurrency is BTC.	
+    Its native cryptocurrency is Ether (ETH).
+
+- Mainly used for peer-to-peer payments and value transfer.
+    Used for smart contracts and decentralized applications.
+
+- Originally uses Proof of Work consensus.
+    Uses Proof of Stake consensus.
+
+- Limited scripting functionality.
+    Supports programmable smart contracts.
+
+- Focuses on decentralized digital money.
+    Focuses on decentralized applications and programmable transactions.
+
+# Question 3 : Differentiate between Permissioned and Permissionless Blockchain. (4 Marks)
+
+- Participation requires authorization.	
+    Anyone can join the network.
+
+- Participants are identified and verified.	
+    Participants may be anonymous or pseudonymous.
+
+- Access and permissions are controlled.	
+    Open participation is allowed.
+
+- Generally provides higher speed and privacy.
+    Generally provides greater openness and decentralization.
+
+- Used in enterprises and organizations.
+    Used in public cryptocurrency networks.
+
+- Example: Enterprise Corda network.
+    Example: Bitcoin, Ethereum.
+
+# Question 4 : What is Consensus in Blockchain? Explain its importance. (6 Marks)
+
+Definition
+Consensus is a mechanism through which the participating nodes of a blockchain network agree on the validity of transactions and the state of the distributed ledger without depending on a central authority.
+Importance of Consensus
+1. Agreement: Ensures that all participating nodes agree on valid transactions and the blockchain state.
+
+2. Transaction validation: Verifies transactions before they are added to the blockchain.
+
+3. Prevention of double spending: Prevents the same cryptocurrency from being spent more than once.
+
+4. Security: Helps protect the network against fraudulent and malicious transactions.
+
+5. Decentralization: Enables nodes to make decisions collectively without a central administrator.
+
+6. Consistency: Maintains a consistent and synchronized ledger among network participants.
+Working of Consensus
+- A participant submits a transaction to the network.
+- Nodes verify the transaction.
+- The consensus algorithm is applied.
+- Network participants agree on valid transactions.
+- The approved transactions are added to the blockchain.
+Examples of consensus algorithms: Proof of Work (PoW), Proof of Stake (PoS), Proof of Activity, Proof of Burn and PBFT.
