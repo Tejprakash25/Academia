@@ -1,4 +1,4 @@
-# UNIT 5 – SOFTWARE TESTING AND QUALITY ASSURANCE
+# Unit 5 
 
 ## Question 1: What is Automation Testing? Explain its Benefits. (6 Marks)
 

@@ -1,4 +1,4 @@
-# UNIT 6 – SOFTWARE TESTING AND QUALITY ASSURANCE
+# Unit 6 
 
 ## Question 1: Explain Total Quality Management (TQM). (6 Marks)
 

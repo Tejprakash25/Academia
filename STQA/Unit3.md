@@ -1,4 +1,4 @@
-# UNIT 3 – SOFTWARE TESTING AND QUALITY ASSURANCE
+# Unit 3 – 
 
 ## Question 1: Explain Static Testing Techniques and Their Usefulness. (6 Marks)
 

@@ -1,4 +1,4 @@
-# UNIT 4 – SOFTWARE TESTING AND QUALITY ASSURANCE
+# Unit 4 
 
 ## Question 1: Explain the Characteristics of Software. (6 Marks)
 
